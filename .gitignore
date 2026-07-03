@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Measurement outputs created by the GUI
+*_angle_snap.csv
+*_plots.png
+
+# Local/editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
